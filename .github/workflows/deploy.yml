@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - arena/e8b5de5d-bhaveshladva-github-io
   workflow_dispatch:
 
 permissions:
